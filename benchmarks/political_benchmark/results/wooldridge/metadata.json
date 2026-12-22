@@ -1,0 +1,38 @@
+{
+  "dataset": "wooldridge",
+  "decline_threshold_pp": 2.0,
+  "train": 37,
+  "validation": 15,
+  "test": 23,
+  "first_test_target": "2005-09",
+  "last_test_target": "2007-07",
+  "start_test_group": "0",
+  "end_test_group": "0",
+  "winner": "Reinforcement Learning",
+  "train_decline_rate": 0.5135135135135135,
+  "coefficients": [
+    0.05467053417972439,
+    0.5549168397676503,
+    0.2123943657111116,
+    0.4192698371954875,
+    0.43936046309959587
+  ],
+  "scaler": {
+    "mean": [
+      5.594594594594595,
+      4.3497375405405405,
+      -0.0026001351351351196,
+      65.39162162162161,
+      -0.13729729729729725
+    ],
+    "sd": [
+      0.6255574577476913,
+      0.10867530569684362,
+      0.04939057544860047,
+      11.376555198352186,
+      6.292587509146214
+    ]
+  },
+  "test_cases": 23,
+  "tests": "passed: prefix/no-lookahead, zero-source nesting, SPD bounds"
+}

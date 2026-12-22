@@ -1,0 +1,38 @@
+{
+  "dataset": "cavari",
+  "decline_threshold_pp": 1.0,
+  "train": 62,
+  "validation": 25,
+  "test": 38,
+  "first_test_target": "observation 100",
+  "last_test_target": "observation 140",
+  "start_test_group": "43",
+  "end_test_group": "44",
+  "winner": "Bayesian Learning",
+  "train_decline_rate": 0.3548387096774194,
+  "coefficients": [
+    -0.5788954961691546,
+    0.6248429624392272,
+    -0.4879941333876997,
+    0.9079256796488518,
+    0.13585596404601843
+  ],
+  "scaler": {
+    "mean": [
+      6.6698924731182805,
+      -88.73709677419355,
+      26.16815095247458,
+      57.67573757327936,
+      -0.49351260690352217
+    ],
+    "sd": [
+      1.4814469057899202,
+      10.918653442845947,
+      15.948094397487772,
+      8.633775464793057,
+      4.741095729742681
+    ]
+  },
+  "test_cases": 38,
+  "tests": "passed: prefix/no-lookahead, zero-source nesting, SPD bounds"
+}

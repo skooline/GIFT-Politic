@@ -1,0 +1,54 @@
+{
+  "dataset": "wooldridge",
+  "threshold_pp": 2.0,
+  "train": 37,
+  "validation": 15,
+  "test": 23,
+  "positive_test": 8,
+  "grid": 17,
+  "domain": [
+    -5,
+    5
+  ],
+  "D_star": 0.12,
+  "interval": 0.45,
+  "eta": 0.30000000000000004,
+  "kappa": 12.0,
+  "rate": 0.15,
+  "gain": 2.0,
+  "steps": 375,
+  "rejected_steps": 0,
+  "min_eigenvalue": 0.9570546301417849,
+  "max_eigenvalue": 1.4901384085335743,
+  "max_abs_g12": 0.029652596334791188,
+  "mean_abs_local_K": 0.16221785021413002,
+  "mean_spatial_K_rms": 0.04406150020097842,
+  "max_abs_K": 0.21089111236402186,
+  "utility_coefficients": [
+    0.05467053417972439,
+    0.5549168397676503,
+    0.2123943657111116,
+    0.4192698371954875,
+    0.43936046309959587
+  ],
+  "scaler": {
+    "mean": [
+      5.594594594594595,
+      4.3497375405405405,
+      -0.0026001351351351196,
+      65.39162162162161,
+      -0.13729729729729725
+    ],
+    "sd": [
+      0.6255574577476913,
+      0.10867530569684362,
+      0.04939057544860047,
+      11.376555198352186,
+      6.292587509146214
+    ]
+  },
+  "readout_K_coef": 0.1415558773798654,
+  "readout_volume_coef": 0.15380484905302197,
+  "tests": "analytic curvature, information tensor, flat stationary, forced spatial metric, prefix, causal ordering, no sources nesting, SPD, fixed boundaries passed",
+  "winner": "Reinforcement Learning"
+}

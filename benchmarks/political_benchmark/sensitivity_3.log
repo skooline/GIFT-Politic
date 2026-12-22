@@ -1,0 +1,42 @@
+cavari {'dataset': 'cavari', 'decline_threshold_pp': 3.0, 'train': 62, 'validation': 25, 'test': 38, 'first_test_target': 'observation 100', 'last_test_target': 'observation 140', 'start_test_group': '43', 'end_test_group': '44', 'winner': 'GIFT Evolving Metric', 'train_decline_rate': 0.20967741935483872, 'coefficients': [-1.4116124837892816, 0.8173836186503226, -0.49604297950828774, 0.7856425275403431, 0.7088755547250704], 'scaler': {'mean': [6.6698924731182805, -88.73709677419355, 26.16815095247458, 57.67573757327936, -0.49351260690352217], 'sd': [1.4814469057899202, 10.918653442845947, 15.948094397487772, 8.633775464793057, 4.741095729742681]}, 'test_cases': 38, 'tests': 'passed: prefix/no-lookahead, zero-source nesting, SPD bounds'}
+                 model  log_loss    brier  accuracy  balanced_accuracy  decline_recall  specificity  precision  n  declines  predicted_declines
+     Bayesian Learning  0.392284 0.105062  0.894737                0.5             0.0          1.0        NaN 38         4                   0
+Reinforcement Learning  0.405518 0.104328  0.894737                0.5             0.0          1.0        NaN 38         4                   0
+     GIFT Fixed Metric  0.398649 0.104986  0.894737                0.5             0.0          1.0        NaN 38         4                   0
+  GIFT Evolving Metric  0.386752 0.102544  0.894737                0.5             0.0          1.0        NaN 38         4                   0
+                           comparison  log_loss_difference    ci_low  ci_high
+     Evolving minus Bayesian Learning            -0.005533 -0.044927 0.022614
+Evolving minus Reinforcement Learning            -0.018767 -0.051829 0.006051
+     Evolving minus GIFT Fixed Metric            -0.011897 -0.029572 0.002595
+ablation:
+   model  log_loss    brier  accuracy  balanced_accuracy  decline_recall  specificity  precision  n  declines  predicted_declines
+ R only  0.401353 0.104482  0.894737                0.5             0.0          1.0        NaN 38         4                   0
+ Q only  0.386831 0.102547  0.894737                0.5             0.0          1.0        NaN 38         4                   0
+Neither  0.401764 0.104494  0.894737                0.5             0.0          1.0        NaN 38         4                   0
+validation-selected alerts:
+                  model  threshold  validation_balanced_accuracy  log_loss    brier  accuracy  balanced_accuracy  decline_recall  specificity  precision  n  declines  predicted_declines
+     Bayesian Learning       0.15                      0.727941  0.392284 0.105062  0.631579           0.352941             0.0     0.705882   0.000000 38         4                  10
+Reinforcement Learning       0.10                      0.727941  0.405518 0.104328  0.500000           0.500000             0.5     0.500000   0.105263 38         4                  19
+     GIFT Fixed Metric       0.10                      0.761029  0.398649 0.104986  0.526316           0.514706             0.5     0.529412   0.111111 38         4                  18
+  GIFT Evolving Metric       0.15                      0.727941  0.386752 0.102544  0.631579           0.573529             0.5     0.647059   0.142857 38         4                  14
+wooldridge {'dataset': 'wooldridge', 'decline_threshold_pp': 3.0, 'train': 37, 'validation': 15, 'test': 23, 'first_test_target': '2005-09', 'last_test_target': '2007-07', 'start_test_group': '0', 'end_test_group': '0', 'winner': 'GIFT Evolving Metric', 'train_decline_rate': 0.2972972972972973, 'coefficients': [-0.9139331866413719, -0.12411441525932332, 0.5211246357669505, 0.5664142538314303, 0.10807391117580079], 'scaler': {'mean': [5.594594594594595, 4.3497375405405405, -0.0026001351351351196, 65.39162162162161, -0.13729729729729725], 'sd': [0.6255574577476913, 0.10867530569684362, 0.04939057544860047, 11.376555198352186, 6.292587509146214]}, 'test_cases': 23, 'tests': 'passed: prefix/no-lookahead, zero-source nesting, SPD bounds'}
+                 model  log_loss    brier  accuracy  balanced_accuracy  decline_recall  specificity  precision  n  declines  predicted_declines
+     Bayesian Learning  0.579061 0.194439  0.826087                0.5             0.0          1.0        NaN 23         4                   0
+Reinforcement Learning  0.551945 0.181624  0.826087                0.5             0.0          1.0        NaN 23         4                   0
+     GIFT Fixed Metric  0.552441 0.181720  0.826087                0.5             0.0          1.0        NaN 23         4                   0
+  GIFT Evolving Metric  0.530869 0.171843  0.826087                0.5             0.0          1.0        NaN 23         4                   0
+                           comparison  log_loss_difference    ci_low   ci_high
+     Evolving minus Bayesian Learning            -0.048193 -0.073201 -0.030042
+Evolving minus Reinforcement Learning            -0.021077 -0.041281 -0.001750
+     Evolving minus GIFT Fixed Metric            -0.021573 -0.034964 -0.008024
+ablation:
+   model  log_loss    brier  accuracy  balanced_accuracy  decline_recall  specificity  precision  n  declines  predicted_declines
+ R only  0.555021 0.182931  0.826087                0.5             0.0          1.0        NaN 23         4                   0
+ Q only  0.530868 0.171842  0.826087                0.5             0.0          1.0        NaN 23         4                   0
+Neither  0.552441 0.181720  0.826087                0.5             0.0          1.0        NaN 23         4                   0
+validation-selected alerts:
+                  model  threshold  validation_balanced_accuracy  log_loss    brier  accuracy  balanced_accuracy  decline_recall  specificity  precision  n  declines  predicted_declines
+     Bayesian Learning       0.25                      0.538462  0.579061 0.194439  0.173913           0.500000             1.0     0.000000   0.173913 23         4                  23
+Reinforcement Learning       0.30                      0.692308  0.551945 0.181624  0.217391           0.526316             1.0     0.052632   0.181818 23         4                  22
+     GIFT Fixed Metric       0.30                      0.692308  0.552441 0.181720  0.217391           0.526316             1.0     0.052632   0.181818 23         4                  22
+  GIFT Evolving Metric       0.25                      0.538462  0.530869 0.171843  0.173913           0.500000             1.0     0.000000   0.173913 23         4                  23

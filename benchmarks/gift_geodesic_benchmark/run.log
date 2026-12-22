@@ -1,0 +1,48 @@
+       case  grid  max_path_error  max_relative_energy_drift
+   identity    17    1.716588e-16               4.014789e-16
+ flat_shear    17    7.921879e-08               8.822281e-11
+unit_sphere    17    2.570881e-04               9.628988e-09
+   identity    33    1.716588e-16               4.014789e-16
+ flat_shear    33    1.184606e-08               4.410438e-11
+unit_sphere    33    7.250611e-06               1.458993e-08
+   identity    65    1.861901e-16               4.014789e-16
+ flat_shear    65    2.914930e-10               1.570367e-10
+unit_sphere    65    1.324998e-07               9.147439e-09
+cavari                        model  log_loss    brier  accuracy  balanced_accuracy  decline_recall
+             PDE metric only  0.600537 0.190333  0.763158                0.5             0.0
+               PDE + local K  0.620541 0.194368  0.763158                0.5             0.0
+   PDE + straight trajectory  0.609332 0.192286  0.763158                0.5             0.0
+   PDE + geodesic trajectory  0.609411 0.192309  0.763158                0.5             0.0
+          PDE + bending only  0.589018 0.187916  0.763158                0.5             0.0
+          PDE + straight + K  0.627700 0.195146  0.763158                0.5             0.0
+    PDE + straight + bending  0.598436 0.190217  0.763158                0.5             0.0
+PDE + local K (legacy scale)  0.620576 0.194374  0.763158                0.5             0.0
+                                                  comparison  log_loss_diff    ci_low  ci_high
+               PDE + geodesic trajectory minus PDE + local K      -0.011130 -0.061587 0.029592
+PDE + geodesic trajectory minus PDE + local K (legacy scale)      -0.011165 -0.061540 0.029268
+   PDE + geodesic trajectory minus PDE + straight trajectory       0.000079 -0.000257 0.000305
+             PDE + geodesic trajectory minus PDE metric only       0.008874 -0.012378 0.026721
+                    PDE + bending only minus PDE metric only      -0.011519 -0.043643 0.015890
+                      PDE + bending only minus PDE + local K      -0.031523 -0.092875 0.022994
+    PDE + straight + bending minus PDE + straight trajectory      -0.010896 -0.038906 0.013514
+           PDE + straight + bending minus PDE + straight + K      -0.029264 -0.085986 0.023422
+{"dataset": "cavari", "threshold_pp": 2.0, "train": 62, "validation": 25, "test": 38, "positive_test": 9, "grid": 17, "rate": 0.15, "gain": 2.0, "affine_horizon": 1.0, "speed_cap": 0.8, "heldout_velocity_resets": 1, "heldout_capped": 3, "mean_bending_norm": 0.005225437242512349, "max_bending_norm": 0.020244085777799667, "mean_abs_turn_deg": 0.6222754418304379, "energy_max_relative_drift": 4.613605014929902e-08, "min_spline_eigenvalue_sampled": 0.8980634025387717, "archive_match": true, "split_causality_checks": "passed", "caveat": "Same two previously analyzed datasets; exploratory secondary test, not new independent validation."}
+wooldridge                        model  log_loss    brier  accuracy  balanced_accuracy  decline_recall
+             PDE metric only  0.652316 0.229545  0.652174                0.5             0.0
+               PDE + local K  0.646515 0.227104  0.652174                0.5             0.0
+   PDE + straight trajectory  0.651942 0.229003  0.652174                0.5             0.0
+   PDE + geodesic trajectory  0.652005 0.229035  0.652174                0.5             0.0
+          PDE + bending only  0.658021 0.230748  0.652174                0.5             0.0
+          PDE + straight + K  0.646581 0.226779  0.652174                0.5             0.0
+    PDE + straight + bending  0.659183 0.231144  0.652174                0.5             0.0
+PDE + local K (legacy scale)  0.644703 0.226317  0.652174                0.5             0.0
+                                                  comparison  log_loss_diff    ci_low  ci_high
+               PDE + geodesic trajectory minus PDE + local K       0.005490 -0.016153 0.034505
+PDE + geodesic trajectory minus PDE + local K (legacy scale)       0.007302 -0.017302 0.039793
+   PDE + geodesic trajectory minus PDE + straight trajectory       0.000063 -0.000236 0.000420
+             PDE + geodesic trajectory minus PDE metric only      -0.000310 -0.016235 0.021601
+                    PDE + bending only minus PDE metric only       0.005706 -0.029487 0.059845
+                      PDE + bending only minus PDE + local K       0.011506 -0.024391 0.069490
+    PDE + straight + bending minus PDE + straight trajectory       0.007240 -0.020110 0.048718
+           PDE + straight + bending minus PDE + straight + K       0.012602 -0.015942 0.058413
+{"dataset": "wooldridge", "threshold_pp": 2.0, "train": 37, "validation": 15, "test": 23, "positive_test": 8, "grid": 17, "rate": 0.15, "gain": 2.0, "affine_horizon": 1.0, "speed_cap": 0.8, "heldout_velocity_resets": 0, "heldout_capped": 5, "mean_bending_norm": 0.016515894979883587, "max_bending_norm": 0.03879745707737026, "mean_abs_turn_deg": 1.4588710552399973, "energy_max_relative_drift": 3.593387454552371e-08, "min_spline_eigenvalue_sampled": 0.9568111915025274, "archive_match": true, "split_causality_checks": "passed", "caveat": "Same two previously analyzed datasets; exploratory secondary test, not new independent validation."}

@@ -1,0 +1,55 @@
+{
+  "scales_train_only": {
+    "curvature": 0.0732486096576821,
+    "straight": 0.12684809548625225,
+    "geodesic": 0.12684809548625225,
+    "bending": 0.002328804906422942
+  },
+  "coeffs_train_only": {
+    "PDE metric only": [],
+    "PDE + local K": [
+      0.10384071650198863
+    ],
+    "PDE + straight trajectory": [
+      -0.18980132947698516
+    ],
+    "PDE + geodesic trajectory": [
+      -0.18634101716844167
+    ],
+    "PDE + bending only": [
+      -0.48356402435567836
+    ],
+    "PDE + straight + K": [
+      -0.18688962601543313,
+      0.09806644959689154
+    ],
+    "PDE + straight + bending": [
+      -0.06949663340708145,
+      -0.4625372633754504
+    ]
+  },
+  "terms": {
+    "PDE metric only": [],
+    "PDE + local K": [
+      "curvature"
+    ],
+    "PDE + straight trajectory": [
+      "straight"
+    ],
+    "PDE + geodesic trajectory": [
+      "geodesic"
+    ],
+    "PDE + bending only": [
+      "bending"
+    ],
+    "PDE + straight + K": [
+      "straight",
+      "curvature"
+    ],
+    "PDE + straight + bending": [
+      "straight",
+      "bending"
+    ]
+  },
+  "legacy_curvature_coefficient": 0.1415558773798654
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+benchmarks/*/data/*_approval.csv
+paper/*.aux
+paper/*.log
+paper/*.out

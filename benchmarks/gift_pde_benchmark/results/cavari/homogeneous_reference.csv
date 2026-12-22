@@ -1,0 +1,2 @@
+model,log_loss,brier,accuracy,balanced_accuracy,decline_recall,specificity,precision,n,declines,predicted_declines
+GIFT Evolving Metric,0.5960925950822817,0.1908090433539982,0.7631578947368421,0.5,0.0,1.0,,38,9,0

@@ -1,0 +1,4 @@
+model,extra_coefficients,trained_coefficient,log_loss,brier,accuracy,balanced_accuracy,decline_recall,specificity,precision,n,declines,predicted_declines
+PDE metric only,0,0.0,0.6005369117678688,0.1903329722476022,0.7631578947368421,0.5,0.0,1.0,,38,9,0
+PDE + intrinsic K,1,-0.43431283269464627,0.6205757259800639,0.19437363068958372,0.7631578947368421,0.5,0.0,1.0,,38,9,0
+PDE + local log volume (control),1,-0.2722791985043295,0.6173308494736265,0.19339802667146952,0.7631578947368421,0.5,0.0,1.0,,38,9,0

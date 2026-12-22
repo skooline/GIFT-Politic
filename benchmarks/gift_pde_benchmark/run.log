@@ -1,0 +1,65 @@
+Analytic curvature and field tests PASS
+                        case  n     dx     rmse  max_error
+                   conformal 17 0.2500 0.001045   0.002183
+curved non-diagonal pullback 17 0.2500 0.001273   0.002366
+  flat non-diagonal pullback 17 0.2500 0.000000   0.000000
+                   conformal 33 0.1250 0.000237   0.000549
+curved non-diagonal pullback 33 0.1250 0.000305   0.000618
+  flat non-diagonal pullback 33 0.1250 0.000000   0.000000
+                   conformal 65 0.0625 0.000057   0.000137
+curved non-diagonal pullback 65 0.0625 0.000075   0.000156
+  flat non-diagonal pullback 65 0.0625 0.000000   0.000000
+cavari Bayesian Learning validation 0.67982 test 0.607255 rate/gain 0.05 1.0
+cavari Reinforcement Learning validation 0.715549 test 0.597859 rate/gain 0.15 2.0
+cavari GIFT Fixed Metric validation 0.701237 test 0.600766 rate/gain 0.15 2.0
+cavari GIFT Evolving PDE validation 0.695636 test 0.600537 rate/gain 0.15 2.0
+cavari GIFT Evolving Metric validation 0.676101 test 0.596093 rate/gain 0.15 2.0
+
+                 model  log_loss    brier  accuracy  balanced_accuracy  decline_recall  specificity  precision  n  declines  predicted_declines
+     Bayesian Learning  0.607255 0.193458  0.763158                0.5             0.0          1.0        NaN 38         9                   0
+Reinforcement Learning  0.597859 0.189759  0.763158                0.5             0.0          1.0        NaN 38         9                   0
+     GIFT Fixed Metric  0.600766 0.189903  0.763158                0.5             0.0          1.0        NaN 38         9                   0
+     GIFT Evolving PDE  0.600537 0.190333  0.763158                0.5             0.0          1.0        NaN 38         9                   0
+                           model  extra_coefficients  trained_coefficient  log_loss    brier  accuracy  balanced_accuracy  decline_recall  specificity  precision  n  declines  predicted_declines
+                 PDE metric only                   0             0.000000  0.600537 0.190333  0.763158                0.5             0.0          1.0        NaN 38         9                   0
+               PDE + intrinsic K                   1            -0.434313  0.620576 0.194374  0.763158                0.5             0.0          1.0        NaN 38         9                   0
+PDE + local log volume (control)                   1            -0.272279  0.617331 0.193398  0.763158                0.5             0.0          1.0        NaN 38         9                   0
+                 model  mean_abs_local_K  spatial_K_rms_mean  log_loss    brier  accuracy  balanced_accuracy  decline_recall  specificity  precision  n  declines  predicted_declines
+              full PDE          0.060751            0.026731  0.600537 0.190333  0.763158                0.5             0.0          1.0        NaN 38         9                   0
+no Ricci-DeTurck block          0.077116            0.038441  0.600342 0.190434  0.763158                0.5             0.0          1.0        NaN 38         9                   0
+                R only          0.002714            0.001808  0.600851 0.189918  0.763158                0.5             0.0          1.0        NaN 38         9                   0
+                Q only          0.062029            0.026745  0.600427 0.190308  0.763158                0.5             0.0          1.0        NaN 38         9                   0
+            no sources          0.000000            0.000000  0.600766 0.189903  0.763158                0.5             0.0          1.0        NaN 38         9                   0
+ grid  step_cap  test_log_loss  curvature_readout_log_loss_locked_coef  curvature_readout_probability_mae_vs_primary  test_brier  probability_mae_vs_primary  local_K_mae_vs_primary  mean_abs_local_K
+   17     0.090       0.600537                                0.620576                                      0.000000    0.190333                    0.000000                0.000000          0.060751
+   17     0.045       0.600535                                0.620529                                      0.000132    0.190332                    0.000022                0.000359          0.060443
+   25     0.045       0.600464                                0.621426                                      0.001819    0.190312                    0.000179                0.006652          0.066989
+   33     0.045       0.600523                                0.622301                                      0.002681    0.190335                    0.000245                0.010079          0.070245
+SUMMARY {"dataset": "cavari", "threshold_pp": 2.0, "train": 62, "validation": 25, "test": 38, "positive_test": 9, "grid": 17, "domain": [-5, 5], "D_star": 0.12, "interval": 0.45, "eta": 0.30000000000000004, "kappa": 12.0, "rate": 0.15, "gain": 2.0, "steps": 625, "rejected_steps": 0, "min_eigenvalue": 0.9023844080027836, "max_eigenvalue": 1.354549302806698, "max_abs_g12": 0.07290041087049265, "mean_abs_local_K": 0.06075062676558295, "mean_spatial_K_rms": 0.026730542695596382, "max_abs_K": 0.1772984894654699, "utility_coefficients": [-0.8938148956094594, 0.7807468770089592, -0.30720488983967187, 0.8904683605462719, 0.6532811336046422], "scaler": {"mean": [6.6698924731182805, -88.73709677419355, 26.16815095247458, 57.67573757327936, -0.49351260690352217], "sd": [1.4814469057899202, 10.918653442845947, 15.948094397487772, 8.633775464793057, 4.741095729742681]}, "readout_K_coef": -0.43431283269464627, "readout_volume_coef": -0.2722791985043295, "tests": "analytic curvature, information tensor, flat stationary, forced spatial metric, prefix, causal ordering, no sources nesting, SPD, fixed boundaries passed", "winner": "Reinforcement Learning"}
+wooldridge Bayesian Learning validation 0.544457 test 0.703324 rate/gain 0.15 1.0
+wooldridge Reinforcement Learning validation 0.554473 test 0.637708 rate/gain 0.05 2.0
+wooldridge GIFT Fixed Metric validation 0.558422 test 0.647377 rate/gain 0.15 2.0
+wooldridge GIFT Evolving PDE validation 0.554874 test 0.652316 rate/gain 0.15 2.0
+wooldridge GIFT Evolving Metric validation 0.547893 test 0.654717 rate/gain 0.15 2.0
+
+                 model  log_loss    brier  accuracy  balanced_accuracy  decline_recall  specificity  precision  n  declines  predicted_declines
+     Bayesian Learning  0.703324 0.247953  0.652174                0.5             0.0          1.0        NaN 23         8                   0
+Reinforcement Learning  0.637708 0.223681  0.652174                0.5             0.0          1.0        NaN 23         8                   0
+     GIFT Fixed Metric  0.647377 0.227506  0.652174                0.5             0.0          1.0        NaN 23         8                   0
+     GIFT Evolving PDE  0.652316 0.229545  0.652174                0.5             0.0          1.0        NaN 23         8                   0
+                           model  extra_coefficients  trained_coefficient  log_loss    brier  accuracy  balanced_accuracy  decline_recall  specificity  precision  n  declines  predicted_declines
+                 PDE metric only                   0             0.000000  0.652316 0.229545  0.652174                0.5             0.0          1.0        NaN 23         8                   0
+               PDE + intrinsic K                   1             0.141556  0.644703 0.226317  0.652174                0.5             0.0          1.0        NaN 23         8                   0
+PDE + local log volume (control)                   1             0.153805  0.644926 0.226410  0.652174                0.5             0.0          1.0        NaN 23         8                   0
+                 model  mean_abs_local_K  spatial_K_rms_mean  log_loss    brier  accuracy  balanced_accuracy  decline_recall  specificity  precision  n  declines  predicted_declines
+              full PDE          0.162218            0.044062  0.652316 0.229545  0.652174                0.5             0.0          1.0        NaN 23         8                   0
+no Ricci-DeTurck block          0.207092            0.069712  0.654709 0.230513  0.652174                0.5             0.0          1.0        NaN 23         8                   0
+                R only          0.001186            0.000901  0.646884 0.227303  0.652174                0.5             0.0          1.0        NaN 23         8                   0
+                Q only          0.161502            0.043803  0.652568 0.229646  0.652174                0.5             0.0          1.0        NaN 23         8                   0
+            no sources          0.000000            0.000000  0.647377 0.227506  0.652174                0.5             0.0          1.0        NaN 23         8                   0
+ grid  step_cap  test_log_loss  curvature_readout_log_loss_locked_coef  curvature_readout_probability_mae_vs_primary  test_brier  probability_mae_vs_primary  local_K_mae_vs_primary  mean_abs_local_K
+   17     0.090       0.652316                                0.644703                                      0.000000    0.229545                    0.000000                0.000000          0.162218
+   17     0.045       0.652314                                0.644703                                      0.000003    0.229544                    0.000005                0.000064          0.162172
+   25     0.045       0.652447                                0.644808                                      0.000456    0.229601                    0.000175                0.017099          0.179317
+   33     0.045       0.652443                                0.644816                                      0.000593    0.229598                    0.000252                0.024669          0.186887
+SUMMARY {"dataset": "wooldridge", "threshold_pp": 2.0, "train": 37, "validation": 15, "test": 23, "positive_test": 8, "grid": 17, "domain": [-5, 5], "D_star": 0.12, "interval": 0.45, "eta": 0.30000000000000004, "kappa": 12.0, "rate": 0.15, "gain": 2.0, "steps": 375, "rejected_steps": 0, "min_eigenvalue": 0.9570546301417849, "max_eigenvalue": 1.4901384085335743, "max_abs_g12": 0.029652596334791188, "mean_abs_local_K": 0.16221785021413002, "mean_spatial_K_rms": 0.04406150020097842, "max_abs_K": 0.21089111236402186, "utility_coefficients": [0.05467053417972439, 0.5549168397676503, 0.2123943657111116, 0.4192698371954875, 0.43936046309959587], "scaler": {"mean": [5.594594594594595, 4.3497375405405405, -0.0026001351351351196, 65.39162162162161, -0.13729729729729725], "sd": [0.6255574577476913, 0.10867530569684362, 0.04939057544860047, 11.376555198352186, 6.292587509146214]}, "readout_K_coef": 0.1415558773798654, "readout_volume_coef": 0.15380484905302197, "tests": "analytic curvature, information tensor, flat stationary, forced spatial metric, prefix, causal ordering, no sources nesting, SPD, fixed boundaries passed", "winner": "Reinforcement Learning"}

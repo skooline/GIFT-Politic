@@ -1,0 +1,5 @@
+model,rate,gain,validation_log_loss,utility_coefficients,tuned_hyperparameters,candidates
+Bayesian Learning,0.15,1.0,0.5444574927108208,5,2,25
+Reinforcement Learning,0.05,2.0,0.554473182757706,5,2,25
+GIFT Fixed Metric,0.15,2.0,0.5584224720632579,5,2,25
+GIFT Evolving Metric,0.15,2.0,0.5478930812630406,5,2,25

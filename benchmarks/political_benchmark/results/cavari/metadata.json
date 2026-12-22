@@ -1,0 +1,38 @@
+{
+  "dataset": "cavari",
+  "decline_threshold_pp": 2.0,
+  "train": 62,
+  "validation": 25,
+  "test": 38,
+  "first_test_target": "observation 100",
+  "last_test_target": "observation 140",
+  "start_test_group": "43",
+  "end_test_group": "44",
+  "winner": "GIFT Evolving Metric",
+  "train_decline_rate": 0.2903225806451613,
+  "coefficients": [
+    -0.8938148956094594,
+    0.7807468770089591,
+    -0.3072048898396718,
+    0.8904683605462722,
+    0.653281133604642
+  ],
+  "scaler": {
+    "mean": [
+      6.6698924731182805,
+      -88.73709677419355,
+      26.16815095247458,
+      57.67573757327936,
+      -0.49351260690352217
+    ],
+    "sd": [
+      1.4814469057899202,
+      10.918653442845947,
+      15.948094397487772,
+      8.633775464793057,
+      4.741095729742681
+    ]
+  },
+  "test_cases": 38,
+  "tests": "passed: prefix/no-lookahead, zero-source nesting, SPD bounds"
+}

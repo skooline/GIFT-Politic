@@ -1,0 +1,3 @@
+model,log_loss,brier,accuracy,balanced_accuracy,decline_recall,specificity,precision,n,declines,predicted_declines
+Train prevalence,0.6999781240455942,0.25340616762473406,0.4782608695652174,0.5,1.0,0.0,0.4782608695652174,23,11,23
+Frozen common utility,0.84777594349224,0.31356231317229005,0.5217391304347826,0.5,0.0,1.0,,23,11,0

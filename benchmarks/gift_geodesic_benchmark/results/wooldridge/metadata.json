@@ -1,0 +1,23 @@
+{
+  "dataset": "wooldridge",
+  "threshold_pp": 2.0,
+  "train": 37,
+  "validation": 15,
+  "test": 23,
+  "positive_test": 8,
+  "grid": 17,
+  "rate": 0.15,
+  "gain": 2.0,
+  "affine_horizon": 1.0,
+  "speed_cap": 0.8,
+  "heldout_velocity_resets": 0,
+  "heldout_capped": 5,
+  "mean_bending_norm": 0.016515894979883587,
+  "max_bending_norm": 0.03879745707737026,
+  "mean_abs_turn_deg": 1.4588710552399973,
+  "energy_max_relative_drift": 3.593387454552371e-08,
+  "min_spline_eigenvalue_sampled": 0.9568111915025274,
+  "archive_match": true,
+  "split_causality_checks": "passed",
+  "caveat": "Same two previously analyzed datasets; exploratory secondary test, not new independent validation."
+}
