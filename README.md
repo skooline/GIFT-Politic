@@ -14,7 +14,7 @@ Three successive, reproducible experiments using the historical Cavari and Woold
 
 Each stage has Python source, requirements, completed numerical results, plots, selected parameters and chronological diagnostics. Stage 1 also includes threshold sensitivity experiments (1 and 3 percentage points); Stages 2–3 contain metric-field and trajectory arrays in NPZ format. Original experiment code and archived results are preserved separately; documentation is adapted for this public repository.
 
-**Comparative manuscript:** [GIFT_Political_Cavari_Wooldridge.tex](paper/GIFT_Political_Cavari_Wooldridge.tex). See [comparison diagnostics](paper/diagnostics.csv) and [reproduction script](paper/comparative_diagnostics.py).
+**Comparative manuscript:** [GIFT_Political_Cavari_Wooldridge.tex](paper/GIFT_Political_Cavari_Wooldridge.tex). [Compiled PDF (7 pages)](paper/GIFT_Political_Cavari_Wooldridge.pdf). See [comparison diagnostics](paper/diagnostics.csv) and [reproduction script](paper/comparative_diagnostics.py).
 
 ## Reproduce
 
